@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Jhonathan Tepan
-- 👀 I’m interested in everything Music, I make playlists for fun and am learning how to produce in Ableton
-- 🌱 I’m currently learning at Hunter College Majoring in Com Sci (I am focused on coding in Python and C++)
-- 🔥 I’m looking to just build up my resume by doing my own little projects
+- 👀 I love all things music, I DJ here and there. 
+- 🌱 I graduated with a BA in Computer Sciene from Hunter College 
+- 🔥 I’m building my portfolio by working on projects with mentors and friends 
 - 📫 How to reach me ... jtepan10@gmail.com
 
 <!---
